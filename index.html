@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio website of Naresha N, Computer Science and Engineering student.">
+  <title>Naresha N | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">NN<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#education">Education</a>
+        <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE STUDENT</p>
+        <h1>Hi, I'm <span>Naresha N.</span><br>Building ideas into<br><span class="outline-text">digital solutions.</span></h1>
+        <p class="hero-description">I’m a Computer Science and Engineering student interested in Artificial Intelligence, Python programming, and Full Stack Development.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="quick-details">
+          <span>📍 Karnataka, India</span><span>🎓 B.E. – CSE</span><span>Semester 5</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative initials graphic">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="initials-card"><span class="mini-label">PORTFOLIO / 2026</span><strong>NN</strong><span class="card-caption">Curious mind.<br>Creative builder.</span></div>
+        <span class="floating-chip chip-ai">✳ AI & ML</span>
+        <span class="floating-chip chip-code">&lt;/&gt; Python</span>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>A little about <span>me.</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead">I’m a motivated Computer Science student who enjoys learning how technology can solve real-world problems.</p>
+        <div class="about-text"><p>My interests include Artificial Intelligence, Python development, Full Stack Development, and Cloud Computing. I’m focused on strengthening my practical skills, building useful projects, and growing as a software professional.</p>
+          <div class="traits"><span>Quick learner</span><span>Teamwork</span><span>Problem-solving</span><span>Adaptability</span><span>Time management</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="education">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">02 / EDUCATION</p><h2>My learning <span>journey.</span></h2></div>
+        <div class="education-card">
+          <div class="edu-icon">🎓</div><div class="edu-main"><p class="edu-date">CURRENTLY PURSUING</p><h3>Bachelor of Engineering</h3><p>Computer Science and Engineering</p><p class="edu-school">East Point College of Engineering and Technology</p></div>
+          <div class="edu-meta"><strong>5th Semester</strong><span>CGPA: 6.5</span></div>
+        </div>
+        <div class="score-grid">
+          <div class="score-card"><span>PUC</span><strong>85<small>%</small></strong><p>Pre-University Course</p></div>
+          <div class="score-card"><span>SSLC</span><strong>93<small>%</small></strong><p>10th Standard</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="eyebrow">03 / WHAT I WORK WITH</p><h2>Technical <span>skills.</span></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">Py</div><h3>Python Programming</h3><p>Programming fundamentals and problem-solving.</p></article>
+        <article class="skill-card"><div class="skill-icon">✳</div><h3>Artificial Intelligence</h3><p>Basic knowledge of AI concepts and applications.</p></article>
+        <article class="skill-card"><div class="skill-icon">ML</div><h3>Machine Learning</h3><p>Basic understanding of machine learning concepts.</p></article>
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Full Stack Development</h3><p>Interest in building end-to-end web applications.</p></article>
+        <article class="skill-card"><div class="skill-icon">☁</div><h3>Cloud Computing</h3><p>Basic knowledge of cloud technologies.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="projects">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">04 / SELECTED WORK</p><h2>Projects I'm <span>proud of.</span></h2></div>
+        <div class="project-grid">
+          <article class="project-card"><div class="project-top"><span class="project-number">PROJECT 01</span><span class="project-symbol">🌱</span></div><h3>AI-Based Crop Disease Detection</h3><p>An AI-based project focused on identifying possible crop diseases from plant images, with the aim of helping farmers recognize crop diseases at an early stage.</p><div class="project-tags"><span>Artificial Intelligence</span><span>Image Analysis</span><span>Agriculture</span></div></article>
+          <article class="project-card"><div class="project-top"><span class="project-number">PROJECT 02</span><span class="project-symbol">🧭</span></div><h3>AI Career Guidance System</h3><p>An AI-based career guidance concept that recommends career paths based on students’ interests and skills to support informed career decisions.</p><div class="project-tags"><span>Artificial Intelligence</span><span>Career Guidance</span><span>Education</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="certifications">
+      <div class="section-heading"><p class="eyebrow">05 / LEARNING</p><h2>Certifications & <span>interests.</span></h2></div>
+      <div class="cert-grid"><div class="cert-item"><span class="cert-check">✓</span><div><h3>AWS</h3><p>Amazon Web Services</p></div></div><div class="cert-item"><span class="cert-check">✓</span><div><h3>Udemy</h3><p>Online learning</p></div></div><div class="cert-item"><span class="cert-check">✓</span><div><h3>Copado</h3><p>Certification / learning</p></div></div></div>
+      <p class="interest-line"><strong>Areas of interest:</strong> Artificial Intelligence · Python Development · Full Stack Development · Cloud Computing · Software Engineering</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner"><p class="eyebrow">06 / CONTACT</p><h2>Let’s build something<br><span>meaningful.</span></h2><p class="contact-intro">I’m open to learning opportunities, collaboration, and connecting with people in technology.</p>
+        <div class="contact-links"><a href="mailto:nareshnaresh32697@gmail.com">✉ nareshnaresh32697@gmail.com</a><a href="tel:+918431271186">☎ +91 84312 71186</a><span>⌖ Karnataka, India</span></div>
+        <a class="button light-button" href="mailto:nareshnaresh32697@gmail.com">Send me an email ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container"><a class="brand" href="#home">NN<span>.</span></a><p>© <span id="year"></span> Naresha N. Designed with curiosity.</p><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
